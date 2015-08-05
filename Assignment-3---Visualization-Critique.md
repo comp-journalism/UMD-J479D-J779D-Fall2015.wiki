@@ -1,5 +1,5 @@
 **JOUR 479D/779D**  
-**Assignment #3 - Visualization Critique **
+**Assignment #3: Visualization Critique**
 
 **Out:** October 26, 2015  
 **Due:** November 9, 2015
