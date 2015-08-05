@@ -1,8 +1,8 @@
 **JOUR 479D/779D**  
 **Assignment #3: Visualization Critique**
 
-**Out:** October 26, 2015  
-**Due:** November 9, 2015
+**Out:** November 2, 2015  
+**Due:** November 16, 2015
 
 **Overview.**
 The goal of this assignment is to develop and practice a critical eye towards data visualization. You will select a data visualization from the news media and write a ~750-1000 word critique including appropriate illustrations or screenshots to make your points. 
@@ -31,4 +31,4 @@ For up to 10 more points on the assignment (out of 100). Consider various differ
 **Submission.**
 Note: This is an individual assignment and you may NOT work in groups. All work should be your own. 
 
-Your should submit your critique as ~750-1000 words including screenshots to help illustrate your points. Mail a PDF (filename of “ASGN3_<lastname>.pdf”) of your write-up to Professor Diakopoulos: nad@umd.edu before class on November 9. 
+Your should submit your critique as ~750-1000 words including screenshots to help illustrate your points. Mail a PDF (filename of “ASGN3_<lastname>.pdf”) of your write-up to Professor Diakopoulos: nad@umd.edu before class on the due date. 
