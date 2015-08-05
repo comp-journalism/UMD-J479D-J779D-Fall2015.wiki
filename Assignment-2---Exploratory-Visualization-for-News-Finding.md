@@ -1,8 +1,8 @@
 **JOUR 479D/779D**  
 **Assignment #2 - Exploratory Visualization for News Finding**
 
-**Out:** March 2, 2015  
-**Due:** March, 23, 2015
+**Out:** October 12, 2015  
+**Due:** November, 2, 2015
 
 **Overview.** 
 This assignment is about using a standard exploratory visualization tool (Tableau) to examine and analyze a dataset for potentially interesting stories or newsworthy insights. What are the messages that we might want to communicate to a news audience? You’ll be provided a social media dataset of tweets related to Michael Brown’s shooting in Ferguson, Mo. that were collected in August 2014. In a write-up you’ll describe at least 3 interesting findings based on your analysis, including the process and screenshots of visualizations that helped you get to those findings. Also in this write-up you’ll reflect on your experience and consider any limitations, benefits, and challenges to using Tableau for this process. 
