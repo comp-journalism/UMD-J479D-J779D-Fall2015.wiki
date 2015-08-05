@@ -13,8 +13,8 @@ To begin you should read [Chapter 3](https://myelms.umd.edu/courses/1132632/file
 The dataset that you’ll be analyzing is a subset of an archive of tweets in which people mention the word “Ferguson” in August 2014. You should read [Ed Summer’s post](http://inkdroid.org/journal/2014/08/30/a-ferguson-twitter-archive/) about the archive carefully as it explains some gaps and limitations in the data that you’ll want to be aware of. The data has been further reduced in size by filtering out non-geocoded tweets. 
 
 There are two versions of the data available for you to analyze:  
-- One row of data for each unique tweet sent (for general analysis). .csv file. 
-- One row of data for each hashtag associated with a tweet (for analyzing hashtag trends). This dataset thus repeats a tweet on multiple rows if it uses multiple hashtags, because there will be one row for each unique hashtag. .csv file.
+- One row of data for each unique tweet sent (for general analysis). [CSV file](http://nad.webfactional.com/publish/479D/geoTweets.csv). 
+- One row of data for each hashtag associated with a tweet (for analyzing hashtag trends). This dataset thus repeats a tweet on multiple rows if it uses multiple hashtags, because there will be one row for each unique hashtag. [CSV file](http://nad.webfactional.com/publish/479D/geoTweetsHashtags.csv).
 
 *Note:* When loading the data in Tableau, be sure to set the geographic role of the longitude column (“long”) correctly as “longitude”. Also be careful to examine the other auto-detected data types that Tableau assigns when loading in the data. 
 
