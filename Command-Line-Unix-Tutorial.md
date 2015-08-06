@@ -38,7 +38,7 @@ Note that the command line reflects your current directory as being "Documents":
 Nicholass-MacBook-Pro:Documents nad$ 
 ```
 
-To move out of the Documents directory back up to the parent directory, use the "cd .." command. 
+To move out of the Documents directory back up to the parent directory, use the "cd" command with an argument of "..": 
 ```bash
 Nicholass-MacBook-Pro:~ nad$ cd ..
 ```
@@ -59,7 +59,28 @@ To move a file or change its name use the "mv" command with two arguments specif
 Nicholass-MacBook-Pro:~ nad$ mv file1.txt file2.txt
 ```
 
-You could move the file to a new directory by specifying the directory path:
+You can move the file to a different directory by specifying the directory path:
 ```bash
 Nicholass-MacBook-Pro:~ nad$ mv file1.txt Documents/file1.txt
+```
+
+To copy a file use the "cp" command with two arguments specified the source filename and the target filename:
+```bash
+Nicholass-MacBook-Pro:~ nad$ cp file1.txt file2.txt
+```
+
+To remove (delete) a file use the "rm" command with an argument to specify the filename to delete (CAUTION, there's no undo!):
+```bash
+Nicholass-MacBook-Pro:~ nad$ rm file1.txt
+```
+
+This is just the tip of the iceberg. There's lots more commands you can use on the command line. Here's a tutorial with more details: https://kb.iu.edu/d/afsk
+
+When you're developing projects on your local computer (rather than on an internet server), you can use a command line program to run a local server that can be used to serve files. 
+```bash
+Nicholass-MacBook-Pro:~ nad$ python -m SimpleHTTPServer 8888 &
+```
+If you edit file1.txt to contain the text "Hello, World!" then you can load file1.txt in your browser, by entering the following address:
+```
+http://localhost:8888/file2.txt
 ```
