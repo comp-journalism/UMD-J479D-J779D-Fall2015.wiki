@@ -27,7 +27,7 @@ If you ever want to learn about all of the flags that are available for a comman
 Nicholass-MacBook-Pro:~ nad$ man ls
 ```
 
-**Changing Directories** 
+**Changing Directories**  
 Let's say there is a directory called "Documents" in my current directory. To move into the Documents directory you can use the "cd" command, short for "change directory".
 ```bash
 Nicholass-MacBook-Pro:~ nad$ cd Documents/
@@ -48,7 +48,7 @@ To create a new directory within your current directory, use the "mkdir" command
 Nicholass-MacBook-Pro:~ nad$ mkdir new_directory_name
 ```
 
-**File Commands**
+**File Commands**  
 To create an empty text file, use the "touch" command with the name of the file to create:
 ```bash
 Nicholass-MacBook-Pro:~ nad$ touch file1.txt
@@ -74,8 +74,7 @@ To remove (delete) a file use the "rm" command with an argument to specify the f
 Nicholass-MacBook-Pro:~ nad$ rm file1.txt
 ```
 
-This is just the tip of the iceberg. There's lots more commands you can use on the command line. Here's a tutorial with lots more: https://kb.iu.edu/d/afsk
-
+**Running a Local Server**  
 When you're developing projects on your local computer (rather than on an internet server), you can use a command line program to run a local server that can be used to serve files. 
 ```bash
 Nicholass-MacBook-Pro:~ nad$ python -m SimpleHTTPServer 8888 &
@@ -84,3 +83,6 @@ If you edit file1.txt to contain the text "Hello, World!" then you can load file
 ```
 http://localhost:8888/file1.txt
 ```
+
+**Learn More**  
+This is just the tip of the iceberg. There's lots more commands you can use on the command line. Here's a another tutorial: https://kb.iu.edu/d/afsk
