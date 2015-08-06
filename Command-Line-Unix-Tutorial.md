@@ -22,12 +22,12 @@ On the command line, you can modify commands by adding "flags" which tweak what 
 Nicholass-MacBook-Pro:~ nad$ ls -l
 ```
 
-If you ever want to learn about all of the flags that are available for a command, use the "man" command (short for "manual"):
+If you ever want to learn about all of the flags that are available for a command, use the "man" command (short for "manual"). The man command expects you to pass an input, also called an argument, which specifies the name of the other command you want the manual on. 
 ```bash
 Nicholass-MacBook-Pro:~ nad$ man ls
 ```
 
-**Changing Directories**
+**Changing Directories**  
 Let's say there is a directory called "Documents" in my current directory. To move into the Documents directory you can use the "cd" command, short for "change directory".
 ```bash
 Nicholass-MacBook-Pro:~ nad$ cd Documents/
@@ -41,4 +41,25 @@ Nicholass-MacBook-Pro:Documents nad$
 To move out of the Documents directory back up to the parent directory, use the "cd .." command. 
 ```bash
 Nicholass-MacBook-Pro:~ nad$ cd ..
+```
+
+To create a new directory within your current directory, use the "mkdir" command with an argument specifying the name of the new directory:
+```bash
+Nicholass-MacBook-Pro:~ nad$ mkdir new_directory_name
+```
+
+**File Commands**
+To create an empty text file, use the "touch" command with the name of the file to create:
+```bash
+Nicholass-MacBook-Pro:~ nad$ touch file1.txt
+```
+
+To move a file or change its name use the "mv" command with two arguments specified the source filename and the target filename:
+```bash
+Nicholass-MacBook-Pro:~ nad$ mv file1.txt file2.txt
+```
+
+You could move the file to a new directory by specifying the directory path:
+```bash
+Nicholass-MacBook-Pro:~ nad$ mv file1.txt Documents/file1.txt
 ```
