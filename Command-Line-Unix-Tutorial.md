@@ -2,5 +2,10 @@ Back in the olden days of computing there were no graphical user interfaces and 
 
 To get started, launch a new terminal window by clicking the "Terminal" app under the "Utilities" application folder. 
 
-It should look something like this, with the name of the computer and the name of the account that you're logged in under shown. 
+It should look something like this, with the name of the computer (e.g., "Nicholass-Macbook-Pro") and the name of the account you used to log into the computer (e.g., "nad").  
 ![](https://github.com/comp-journalism/UMD-J479D-J779D-Fall2015/blob/master/Images/Screenshot%202015-08-06%2016.20.12.png)
+
+You can navigate between different directories on your computer from the terminal. (Directories store files and can also hierarchically store other directories). 
+
+To determine where you currently are in your file system type:
+```pwd```
