@@ -2,3 +2,5 @@ Back in the olden days of computing there were no graphical user interfaces and 
 
 To get started, launch a new terminal window by clicking the "Terminal" app under the "Utilities" application folder. 
 
+It should look something like this, with the name of the computer and the name of the account that you're logged in under shown. 
+![](https://github.com/comp-journalism/UMD-J479D-J779D-Fall2015/blob/master/Images/Screenshot%202015-08-06%2016.20.12.png)
