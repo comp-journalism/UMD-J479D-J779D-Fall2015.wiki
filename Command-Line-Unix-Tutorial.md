@@ -17,7 +17,17 @@ To list the contents of the current directory, use the "ls" command. The termina
 Nicholass-MacBook-Pro:~ nad$ ls
 ```
 
-Let's say there is a directory called "Documents" in my current directory. To move into the Documents you can use the "cd" command, short for "change directory".
+Let's say there is a directory called "Documents" in my current directory. To move into the Documents directory you can use the "cd" command, short for "change directory".
 ```bash
 Nicholass-MacBook-Pro:~ nad$ cd Documents/
+```
+
+Note that the command line reflects your current directory as being "Documents":
+```bash
+Nicholass-MacBook-Pro:Documents nad$ 
+```
+
+To move out of the Documents directory back up to the parent directory, use the "cd .." command. 
+```bash
+Nicholass-MacBook-Pro:~ nad$ cd ..
 ```
