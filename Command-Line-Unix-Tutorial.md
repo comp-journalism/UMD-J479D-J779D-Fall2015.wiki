@@ -3,11 +3,21 @@ Back in the olden days of computing there were no graphical user interfaces and 
 To get started, launch a new terminal window by clicking the "Terminal" app under the "Utilities" application folder. 
 
 It should look something like this, with the name of the computer (e.g., "Nicholass-Macbook-Pro") and the name of the account you used to log into the computer (e.g., "nad").  
-![](https://github.com/comp-journalism/UMD-J479D-J779D-Fall2015/blob/master/Images/Screenshot%202015-08-06%2016.20.12.png|width=100px)
+<img src="https://github.com/comp-journalism/UMD-J479D-J779D-Fall2015/blob/master/Images/Screenshot%202015-08-06%2016.20.12.png" width="600"></img>
 
-You can navigate between different directories on your computer from the terminal. (Directories store files and can also hierarchically store other directories). 
+You can navigate between different directories on your computer from the terminal. (Directories contain files and can also hierarchically contain other directories). 
 
-To determine where you currently are in your file system type:
+To determine where you currently are in your file system type use the "pwd" command. The terminal will print out the current directory:
 ```bash
 Nicholass-MacBook-Pro:~ nad$ pwd
+```
+
+To list the contents of the current directory, use the "ls" command. The terminal will print out any files or directories within the current directory. 
+```bash
+Nicholass-MacBook-Pro:~ nad$ ls
+```
+
+Let's say there is a directory called "Documents" in my current directory. To move into the Documents you can use the "cd" command, short for "change directory".
+```bash
+Nicholass-MacBook-Pro:~ nad$ cd Documents/
 ```
