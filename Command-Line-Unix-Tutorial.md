@@ -17,6 +17,17 @@ To list the contents of the current directory, use the "ls" command. The termina
 Nicholass-MacBook-Pro:~ nad$ ls
 ```
 
+On the command line, you can modify commands by adding "flags" which tweak what the command means. To list the contents of the current directory with all of the details like file size, access permissions, and creation date, use the "-l" flag, so "ls -l"
+```bash
+Nicholass-MacBook-Pro:~ nad$ ls -l
+```
+
+If you ever want to learn about all of the flags that are available for a command, use the "man" command (short for "manual"):
+```bash
+Nicholass-MacBook-Pro:~ nad$ man ls
+```
+
+**Changing Directories**
 Let's say there is a directory called "Documents" in my current directory. To move into the Documents directory you can use the "cd" command, short for "change directory".
 ```bash
 Nicholass-MacBook-Pro:~ nad$ cd Documents/
