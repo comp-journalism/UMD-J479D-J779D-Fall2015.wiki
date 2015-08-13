@@ -1,0 +1,12 @@
+##For 779D students only!##
+
+**Instructions**
+Please sign up to read, present, and lead a discussion on one of the following research papers (you can edit the wiki page directly to list your name and the paper you've selected for the given date). 
+
+- Zhicheng Liu and Jeffrey Heer. The Effects of Interactive Latency on Exploratory Visual Analysis. IEEE Transactions on Visualization and Computer Graphics, 20 (12). 2013. [PDF](http://idl.cs.washington.edu/files/2014-Latency-InfoVis.pdf)
+- Fereshteh Amini et al. Understanding Data Videos: Looking at Narrative Visualization through the Cinematography Lens. Proc. Human Factors in Computing Systems (CHI). 2015. [PDF](http://hci.cs.umanitoba.ca/assets/publication_files/DataVideoStorytellingCHI2015_Revision_Final.pdf)
+- Gerard Smit, Yael de Haan, Laura Buijs. Visualizing News: Make it Work. Digital Journalism. Vol. 2, Iss. 3, 2014 [Link](http://www.tandfonline.com/doi/abs/10.1080/21670811.2014.897847?src=recsys#preview)
+- Steve Haroz, Robert Kosara, Steven L. Franconeri. ISOTYPE Visualization – Working Memory, Performance, and Engagement with Pictographs. Proc. Human Factors in Computing Systems (CHI). 2015. [Link](http://kosara.net/papers/2015/Haroz_CHI_2015.pdf)
+- Murray Dick. Interactive Infographics and News Values. Digital Journalism. Vol. 2, Iss. 4, Sep. 2013. [Link](http://www.tandfonline.com/doi/abs/10.1080/21670811.2013.841368#.Vcz-_BNViko)
+- Arvind Satyanarayan and Jeffrey Heer. Lyra: An Interactive Visualization Design Environment. Computer Graphics Forum (Proc. EuroVis), 2014. [PDF](http://idl.cs.washington.edu/files/2014-Lyra-EuroVis.pdf)
+- Scott Bateman et al. Useful junk?: the effects of visual embellishment on comprehension and memorability of charts. Proc. Conference on Human Factors in Computing Systems (CHI). [PDF](http://hci.usask.ca/uploads/173-pap0297-bateman.pdf)
