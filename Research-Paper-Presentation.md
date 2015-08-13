@@ -11,7 +11,7 @@ Please sign up to read, present, and lead a discussion on one of the following r
 - Arvind Satyanarayan and Jeffrey Heer. Lyra: An Interactive Visualization Design Environment. Computer Graphics Forum (Proc. EuroVis), 2014. [PDF](http://idl.cs.washington.edu/files/2014-Lyra-EuroVis.pdf)
 - Scott Bateman et al. Useful junk?: the effects of visual embellishment on comprehension and memorability of charts. Proc. Conference on Human Factors in Computing Systems (CHI). [PDF](http://hci.usask.ca/uploads/173-pap0297-bateman.pdf)
 
-**Open Dates (sign up here)**  
+**Open Dates (sign up here by clicking "edit" in the upper right corner)**  
 - October 26
 - November 2
 - November 9
