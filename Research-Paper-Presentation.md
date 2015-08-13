@@ -1,7 +1,7 @@
 ##For 779D students only!##
 
 **Instructions.**
-Please sign up to read, present, and lead a discussion on one of the following research papers. Below you'll find a list of dates where you should list your name and the paper you're going to cover on that date. You'll have about 20 minutes. You'll be responsible for summarizing and presenting the main findings of that paper to the class and to develop a conversation with the class based on those findings and any questions that emerge from that. 
+Please sign up to read, present, and lead a discussion on one of the following research papers in class. You should make your selection by **Sept. 14th**. Further below you'll find a list of dates where you should list your name and the paper you're going to cover on that date. You'll have about 20 minutes. You'll be responsible for summarizing and presenting the main findings of that paper as well as developing a conversation with the class based on findings and interesting questions that emerge. 
 
 - Zhicheng Liu and Jeffrey Heer. The Effects of Interactive Latency on Exploratory Visual Analysis. IEEE Transactions on Visualization and Computer Graphics, 20 (12). 2013. [PDF](http://idl.cs.washington.edu/files/2014-Latency-InfoVis.pdf)
 - Fereshteh Amini et al. Understanding Data Videos: Looking at Narrative Visualization through the Cinematography Lens. Proc. Human Factors in Computing Systems (CHI). 2015. [PDF](http://hci.cs.umanitoba.ca/assets/publication_files/DataVideoStorytellingCHI2015_Revision_Final.pdf)
