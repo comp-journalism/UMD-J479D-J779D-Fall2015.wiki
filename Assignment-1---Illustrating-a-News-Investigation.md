@@ -25,7 +25,7 @@ Using the data that is provided and linked above develop your charts as you woul
 *Step #4*  
 [Copy the raw text](https://github.com/comp-journalism/UMD-J479D-J779D-Fall2015/blob/master/Asgn1/article.html) from the original article and create your own HTML page design which integrates the article text and your two visualizations. Style it using CSS to tie everything together. Think about how an end-user would see this page as a package which connects the article text and the visualizations. 
 
-**Submission**
+**Submission**  
 This is an individual assignment and you may NOT work in groups. All work should be your own. You may use code you find online provided that you clearly credit the source in your own source code (with a link), as well as in your write-up. You must complete the assignment using D3 however. 
 
 Your should submit a write-up of up to ~500 words describing your rationale for your design decisions and your process and reflection on the assignment: Why did you choose to illustrate what you did? Why did you choose the visualizations that you did, including their size, colors, scales, fonts and other visual elements? How do you think your visualizations help to illustrate the article? You should also append to your write up copies (photos are fine) of all sketches that you created during your design process. If you used other data in your visualizations, provide links. You should also provide some reflection on what was most challenging about the assignment. 
