@@ -15,6 +15,6 @@ Please sign up to read, present, and lead a discussion on one of the following r
 - October 26
 - November 2 - Naomi Eide, "Useful junk?: the effects of visual embellishment on comprehension and memorability of charts."
 - November 9
-- November 16
+- November 16 - Joey Trull -  ISOTYPE Visualization – Working Memory, Performance, and Engagement with Pictographs. Proc. Human Factors in Computing Systems 
 - November 23
 - November 30
