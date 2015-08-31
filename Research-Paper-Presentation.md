@@ -13,7 +13,7 @@ Please sign up to read, present, and lead a discussion on one of the following r
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner)**  
 - October 26
-- November 2
+- November 2 - Naomi Eide, "Useful junk?: the effects of visual embellishment on comprehension and memorability of charts."
 - November 9
 - November 16
 - November 23
