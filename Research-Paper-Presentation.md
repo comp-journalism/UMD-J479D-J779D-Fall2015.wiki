@@ -16,5 +16,5 @@ Please sign up to read, present, and lead a discussion on one of the following r
 - November 2 - Naomi Eide, "Useful junk?: the effects of visual embellishment on comprehension and memorability of charts."
 - November 9
 - November 16 - Joey Trull -  ISOTYPE Visualization – Working Memory, Performance, and Engagement with Pictographs. Proc. Human Factors in Computing Systems 
-- November 23
+- November 23 - Courtney Mabeus -  Murray Dick. Interactive Infographics and News Values. Digital Journalism. Vol. 2, Iss. 4, Sep. 2013. [Link](http://www.tandfonline.com/doi/abs/10.1080/21670811.2013.841368#.Vcz-_BNViko)
 - November 30
