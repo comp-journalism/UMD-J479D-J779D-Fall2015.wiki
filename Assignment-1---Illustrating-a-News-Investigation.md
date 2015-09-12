@@ -30,6 +30,6 @@ This is an individual assignment and you may NOT work in groups. All work should
 
 Your should submit a write-up of up to ~500 words describing your rationale for your design decisions and your process and reflection on the assignment: Why did you choose to illustrate what you did? Why did you choose the visualizations that you did, including their size, colors, scales, fonts and other visual elements? How do you think your visualizations help to illustrate the article? You should also append to your write up copies (photos are fine) of all sketches that you created during your design process. If you used other data in your visualizations, provide links. You should also provide some reflection on what was most challenging about the assignment. 
 
-You should also submit a zip file of your final coded page named according to ASGN1_\<lastname\>.zip. Make sure that it can easily be unzipped and tested (i.e. make all paths relative so they are not specific to your individual computer). 
+You should also submit a zip file of your final coded page named according to ASGN1_\<your lastname\>.zip. Make sure that it can easily be unzipped and tested (i.e. make all paths relative so they are not specific to your individual computer). 
 
-Mail your zip file and PDF (filename of ASGN1_\<lastname\>.pdf) of your write-up to Professor Diakopoulos: nad@umd.edu before class on the due date. 
+Mail your zip file and PDF (filename of ASGN1_\<your lastname\>.pdf) of your write-up to Professor Diakopoulos: nad@umd.edu before class on the due date. 
