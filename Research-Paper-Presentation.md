@@ -17,4 +17,4 @@ Please sign up to read, present, and lead a discussion on one of the following r
 - November 9 - Mukul Agarwal - Understanding Data Videos: Looking at Narrative Visualization through the Cinematography Lens
 - November 16 - Joey Trull -  ISOTYPE Visualization – Working Memory, Performance, and Engagement with Pictographs. Proc. Human Factors in Computing Systems 
 - November 23 - Courtney Mabeus -  Murray Dick. Interactive Infographics and News Values. Digital Journalism. Vol. 2, Iss. 4, Sep. 2013. [Link](http://www.tandfonline.com/doi/abs/10.1080/21670811.2013.841368#.Vcz-_BNViko)
-- November 30
+- November 30 - Rajath Vijapur Prakash Rao - Lyra: An Interactive Visualization Design Environment. Computer Graphics Forum
