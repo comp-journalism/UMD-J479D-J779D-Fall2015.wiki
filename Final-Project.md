@@ -1,4 +1,5 @@
-# Deadline Timeline (deadlines are at 1pm on the day listed)
+# Deadline Timeline 
+Note: (deadlines are at 1pm on the day listed)
 
 * 10/5/15 Project out
 * 10/12/15 Team formation DUE (email team members to nad@umd.edu)
