@@ -1,4 +1,4 @@
-# Deadline Timeline 
+## Deadline Timeline 
 Note: Deadlines are at 1pm on the day listed
 
 * 10/5/15 Project out
