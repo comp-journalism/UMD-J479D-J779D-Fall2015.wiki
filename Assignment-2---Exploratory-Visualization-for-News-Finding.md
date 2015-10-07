@@ -37,7 +37,7 @@ Note: This is an individual assignment and you may NOT work in groups. All work 
 
 Your should submit a write-up of up to ~750 words describing and contextualizing your three findings, including screenshots showing a trace of the visualizations you used and how they contributed to showing each finding, and an explanation of why you think the finding is interesting or otherwise significant. You may have to do other research to contextualize your findings as well. You do not have to create polished publishable visualizations, you just need to show your analytic process. In your write-up include a section where you reflect on your experience and consider any limitations, benefits, and challenges to using Tableau for this process. 
 
-Mail a PDF (filename of “ASGN2_<lastname>.pdf”) of your write-up to Professor Diakopoulos: nad@umd.edu before class on the due date. 
+Mail a PDF (filename of “ASGN2_\<lastname\>.pdf”) of your write-up to Professor Diakopoulos: nad@umd.edu before class on the due date. 
 
 
 
