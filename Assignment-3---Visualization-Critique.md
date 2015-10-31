@@ -26,7 +26,7 @@ Other questions that may guide your critical analysis:
 Your critique will be evaluated according to your consideration of a diverse set of design and usability criteria, the appropriate use and application of design rationale, contextualization and explanation of the apparent intent and story portrayed, and the overall clarity of the write-up. 
 
 **Extra Credit.**
-For up to 10 more points on the assignment (out of 100). Consider various different goals for the visualization and choose one, e.g. advocating or persuading for a specific point of view, interpretation, or emotional appeal (e.g. sad, angry, disgusted, happy, surprised, fearful), or creating a different aesthetic experience. Think about how you would use color, space, iconography, text, framing, interactivity, or animation to convey the visualization differently. Provide an annotated sketch or mockup of your re-envisioned visualization and write an additional ~300 words describing your redesign and why it better meets your stated design goal.
+For up to 5 additional points on the assignment (which is graded out of 100). Consider different emotional appeals that the visualization might make (e.g. sad, angry, disgusted, happy, surprised, fearful). Think about how you would use color, space, iconography, text, framing, interactivity, or animation to convey and focus on just one of those emotions in the visualization. Provide an annotated mockup of your re-envisioned visualization and write an additional ~300 words describing your redesign and why it meets your stated design goal.
 
 **Submission.**
 Note: This is an individual assignment and you may NOT work in groups. All work should be your own. 
