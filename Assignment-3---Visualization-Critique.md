@@ -31,4 +31,4 @@ For up to 5 additional points on the assignment (which is graded out of 100). Co
 **Submission.**
 Note: This is an individual assignment and you may NOT work in groups. All work should be your own. 
 
-Your should submit your critique as ~750-1000 words including screenshots to help illustrate your points. Mail a PDF (filename of “ASGN3_<lastname>.pdf”) of your write-up to Professor Diakopoulos: nad@umd.edu before class on the due date. 
+Your should submit your critique as ~750-1000 words including screenshots to help illustrate your points. Mail a PDF (filename of “ASGN3_\<lastname\>.pdf”) of your write-up to Professor Diakopoulos: nad@umd.edu before class on the due date. 
