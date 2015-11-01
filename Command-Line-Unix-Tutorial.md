@@ -79,7 +79,7 @@ When you're developing projects on your local computer (rather than on an intern
 ```bash
 Nicholass-MacBook-Pro:~ nad$ python -m SimpleHTTPServer 8888 &
 ```
-Edit file1.txt to contain the text "Hello, World!", then you'll see that displayed when you can load file1.txt in your browser using the following address:
+Edit file1.txt to contain the text "Hello, World!", then you'll see that displayed when you load file1.txt in your browser using the following address:
 ```
 http://localhost:8888/file1.txt
 ```
