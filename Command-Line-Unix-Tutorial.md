@@ -54,7 +54,7 @@ To create an empty text file, use the "touch" command with the name of the file 
 Nicholass-MacBook-Pro:~ nad$ touch file1.txt
 ```
 
-To move a file or change its name use the "mv" command with two arguments specified the source filename and the target filename:
+To move a file or change its name use the "mv" command with two arguments specifying the source filename and the target filename:
 ```bash
 Nicholass-MacBook-Pro:~ nad$ mv file1.txt file2.txt
 ```
