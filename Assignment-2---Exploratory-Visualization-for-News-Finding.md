@@ -8,7 +8,7 @@
 This assignment is about using a standard exploratory visualization tool (Tableau) to examine and analyze a dataset for potentially interesting stories or newsworthy insights. What are the messages that we might want to communicate to a news audience? You’ll be provided a social media dataset of tweets related to Michael Brown’s shooting in Ferguson, Mo. that were collected in August 2014. In a write-up you’ll describe at least 3 interesting findings based on your analysis, including the process and screenshots of visualizations that helped you get to those findings. Also in this write-up you’ll reflect on your experience and consider any limitations, benefits, and challenges to using Tableau for this process. 
 
 **Getting Started.**
-To begin you should read [Chapter 3](https://myelms.umd.edu/files/39864884/download?download_frd=1) in Andy Kirk’s “Data Visualization: a successful design process”. This will give you a blueprint for thinking about exploring your data with an editorial eye. 
+To begin you should read [Chapter 3](https://umd.instructure.com/files/44453577/download?download_frd=1) in Andy Kirk’s “Data Visualization: a successful design process”. This will give you a blueprint for thinking about exploring your data with an editorial eye. 
 
 The dataset that you’ll be analyzing is a subset of an archive of tweets in which people mention the word “Ferguson” in August 2014. You should read [Ed Summer’s post](http://inkdroid.org/journal/2014/08/30/a-ferguson-twitter-archive/) about the archive carefully as it explains some gaps and limitations in the data that you’ll want to be aware of. The data has been further reduced in size by filtering out non-geocoded tweets. 
 
